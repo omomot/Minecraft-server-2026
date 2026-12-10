@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "b81c487263b83b59adc4f44a1c180ac1"
+	name: "Lena#b81c4872"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		11BEA03A82966C5B: 1L
+	}
+	started: {
+		7CEC01561E744EFD: 1796858293007L
+		11BEA03A82966C5B: 1796858293007L
+		0000000000000001: 1796858293007L
+		51FE38DFB14D1D53: 1796858293007L
+	}
+	completed: {
+		7CEC01561E744EFD: 1796858293009L
+		11BEA03A82966C5B: 1796858293009L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

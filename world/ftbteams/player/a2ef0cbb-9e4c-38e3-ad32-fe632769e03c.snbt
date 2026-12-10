@@ -1,0 +1,19 @@
+{
+	id: "a2ef0cbb-9e4c-38e3-ad32-fe632769e03c"
+	type: "player"
+	player_name: "Gnome"
+	ranks: {
+		a2ef0cbb-9e4c-38e3-ad32-fe632769e03c: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Gnome"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59AAFF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [ ]
+	extra: { }
+}

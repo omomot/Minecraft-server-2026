@@ -1,0 +1,19 @@
+{
+	id: "ddafd79f-6184-3a9a-b7fb-ddeafaed7189"
+	type: "player"
+	player_name: "fimozik2509"
+	ranks: {
+		ddafd79f-6184-3a9a-b7fb-ddeafaed7189: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "fimozik2509"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFAE"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [ ]
+	extra: { }
+}

@@ -1,0 +1,19 @@
+{
+	id: "b81c4872-63b8-3b59-adc4-f44a1c180ac1"
+	type: "player"
+	player_name: "Lena"
+	ranks: {
+		b81c4872-63b8-3b59-adc4-f44a1c180ac1: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Lena"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFF359"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [ ]
+	extra: { }
+}

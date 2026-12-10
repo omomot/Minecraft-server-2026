@@ -1,0 +1,23 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "natures_spirit:maple_log"
+    },
+    {
+      "item": "natures_spirit:maple_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_maple_log"
+    },
+    {
+      "item": "natures_spirit:stripped_maple_wood"
+    }
+  ],
+  "result": {
+    "id": "natures_spirit:maple_chest_boat",
+    "count": 1
+  },
+  "ingredient_count": 3,
+  "type": "sawmill:woodcutting"
+}
