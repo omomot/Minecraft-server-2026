@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:wisteria_log"
+      "item": "minecraft:crimson_stem"
     },
     {
-      "item": "natures_spirit:wisteria_wood"
+      "item": "minecraft:crimson_hyphae"
     },
     {
-      "item": "natures_spirit:stripped_wisteria_log"
+      "item": "minecraft:stripped_crimson_stem"
     },
     {
-      "item": "natures_spirit:stripped_wisteria_wood"
+      "item": "minecraft:stripped_crimson_hyphae"
     }
   ],
   "result": {

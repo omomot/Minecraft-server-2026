@@ -1,8 +1,19 @@
 {
   "group": "logs",
-  "ingredient": {
-    "item": "betternether:nether_mushroom_stem"
-  },
+  "ingredient": [
+    {
+      "item": "biomesoplenty:pine_log"
+    },
+    {
+      "item": "biomesoplenty:pine_wood"
+    },
+    {
+      "item": "biomesoplenty:stripped_pine_log"
+    },
+    {
+      "item": "biomesoplenty:stripped_pine_wood"
+    }
+  ],
   "result": {
     "id": "farmersdelight:cutting_board",
     "count": 1

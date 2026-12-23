@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "biomesoplenty:hellbark_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "biomesoplenty:hellbark_wood"
+    },
+    {
+      "item": "biomesoplenty:stripped_hellbark_log"
+    },
+    {
+      "item": "biomesoplenty:stripped_hellbark_wood"
     }
   ],
   "result": {

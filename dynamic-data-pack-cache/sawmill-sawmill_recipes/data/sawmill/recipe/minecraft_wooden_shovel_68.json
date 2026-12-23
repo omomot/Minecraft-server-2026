@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:jellyshroom_log"
+      "item": "betterend:helix_tree_log"
     },
     {
-      "item": "betterend:jellyshroom_bark"
+      "item": "betterend:helix_tree_bark"
     },
     {
-      "item": "betterend:jellyshroom_stripped_log"
+      "item": "betterend:helix_tree_stripped_log"
     },
     {
-      "item": "betterend:jellyshroom_stripped_bark"
+      "item": "betterend:helix_tree_stripped_bark"
     }
   ],
   "result": {

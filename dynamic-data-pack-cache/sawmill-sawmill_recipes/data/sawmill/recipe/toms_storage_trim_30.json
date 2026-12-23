@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:jacaranda_log"
+      "item": "betternether:willow_log"
     },
     {
-      "item": "biomesoplenty:jacaranda_wood"
+      "item": "betternether:willow_bark"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_log"
+      "item": "betternether:willow_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_wood"
+      "item": "betternether:willow_stripped_bark"
     }
   ],
   "result": {

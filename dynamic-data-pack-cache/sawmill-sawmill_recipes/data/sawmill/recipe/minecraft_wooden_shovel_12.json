@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:anchor_tree_log"
+      "item": "natures_spirit:larch_log"
     },
     {
-      "item": "betternether:anchor_tree_bark"
+      "item": "natures_spirit:larch_wood"
     },
     {
-      "item": "betternether:anchor_tree_stripped_log"
+      "item": "natures_spirit:stripped_larch_log"
     },
     {
-      "item": "betternether:anchor_tree_stripped_bark"
+      "item": "natures_spirit:stripped_larch_wood"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:cypress_log"
+      "item": "betterend:end_lotus_log"
     },
     {
-      "item": "natures_spirit:cypress_wood"
+      "item": "betterend:end_lotus_bark"
     },
     {
-      "item": "natures_spirit:stripped_cypress_log"
+      "item": "betterend:end_lotus_stripped_log"
     },
     {
-      "item": "natures_spirit:stripped_cypress_wood"
+      "item": "betterend:end_lotus_stripped_bark"
     }
   ],
   "result": {

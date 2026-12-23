@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "natures_spirit:larch_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "natures_spirit:larch_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_larch_log"
+    },
+    {
+      "item": "natures_spirit:stripped_larch_wood"
     }
   ],
   "result": {

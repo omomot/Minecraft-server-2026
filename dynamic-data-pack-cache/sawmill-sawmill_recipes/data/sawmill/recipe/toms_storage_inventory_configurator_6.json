@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:pine_log"
+      "item": "natures_spirit:joshua_log"
     },
     {
-      "item": "biomesoplenty:pine_wood"
-    },
-    {
-      "item": "biomesoplenty:stripped_pine_log"
-    },
-    {
-      "item": "biomesoplenty:stripped_pine_wood"
+      "item": "natures_spirit:stripped_joshua_log"
     }
   ],
   "result": {

@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:hellbark_planks"
+    "item": "natures_spirit:coconut_planks"
   },
   "result": {
     "id": "supplementaries:item_shelf",

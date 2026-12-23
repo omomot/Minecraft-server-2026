@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:echo_log"
+      "item": "biomesoplenty:umbran_log"
     },
     {
-      "item": "deeperdarker:echo_wood"
+      "item": "biomesoplenty:umbran_wood"
     },
     {
-      "item": "deeperdarker:stripped_echo_log"
+      "item": "biomesoplenty:stripped_umbran_log"
     },
     {
-      "item": "deeperdarker:stripped_echo_wood"
+      "item": "biomesoplenty:stripped_umbran_wood"
     }
   ],
   "result": {

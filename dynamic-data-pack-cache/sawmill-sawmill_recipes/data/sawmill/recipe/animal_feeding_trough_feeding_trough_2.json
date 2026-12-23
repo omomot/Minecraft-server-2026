@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:redwood_log"
+      "item": "natures_spirit:wisteria_log"
     },
     {
-      "item": "natures_spirit:redwood_wood"
+      "item": "natures_spirit:wisteria_wood"
     },
     {
-      "item": "natures_spirit:stripped_redwood_log"
+      "item": "natures_spirit:stripped_wisteria_log"
     },
     {
-      "item": "natures_spirit:stripped_redwood_wood"
+      "item": "natures_spirit:stripped_wisteria_wood"
     }
   ],
   "result": {

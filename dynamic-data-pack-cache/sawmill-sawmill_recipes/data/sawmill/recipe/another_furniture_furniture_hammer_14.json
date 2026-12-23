@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:bamboo_block"
+      "item": "charm:ebony_log"
     },
     {
-      "item": "minecraft:stripped_bamboo_block"
+      "item": "charm:ebony_wood"
+    },
+    {
+      "item": "charm:stripped_ebony_log"
+    },
+    {
+      "item": "charm:stripped_ebony_wood"
     }
   ],
   "result": {

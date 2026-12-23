@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "betternether:anchor_tree_planks"
+    "item": "natures_spirit:redwood_planks"
   },
   "result": {
     "id": "minecraft:bowl",

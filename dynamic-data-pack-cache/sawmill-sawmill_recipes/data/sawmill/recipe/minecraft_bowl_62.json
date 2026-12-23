@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:sugi_log"
+      "item": "natures_spirit:palo_verde_log"
     },
     {
-      "item": "natures_spirit:sugi_wood"
+      "item": "natures_spirit:palo_verde_wood"
     },
     {
-      "item": "natures_spirit:stripped_sugi_log"
+      "item": "natures_spirit:stripped_palo_verde_log"
     },
     {
-      "item": "natures_spirit:stripped_sugi_wood"
+      "item": "natures_spirit:stripped_palo_verde_wood"
     }
   ],
   "result": {

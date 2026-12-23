@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:sugi_planks"
+    "item": "biomesoplenty:maple_planks"
   },
   "result": {
     "id": "handcrafted:wood_bowl",

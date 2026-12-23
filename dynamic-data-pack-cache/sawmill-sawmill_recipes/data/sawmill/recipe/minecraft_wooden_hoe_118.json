@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:acacia_log"
+      "item": "natures_spirit:olive_log"
     },
     {
-      "item": "minecraft:acacia_wood"
+      "item": "natures_spirit:olive_wood"
     },
     {
-      "item": "minecraft:stripped_acacia_log"
+      "item": "natures_spirit:stripped_olive_log"
     },
     {
-      "item": "minecraft:stripped_acacia_wood"
+      "item": "natures_spirit:stripped_olive_wood"
     }
   ],
   "result": {

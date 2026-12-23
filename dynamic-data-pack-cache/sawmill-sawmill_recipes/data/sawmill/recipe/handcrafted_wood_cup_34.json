@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:dark_oak_log"
+      "item": "natures_spirit:mahogany_log"
     },
     {
-      "item": "minecraft:dark_oak_wood"
+      "item": "natures_spirit:mahogany_wood"
     },
     {
-      "item": "minecraft:stripped_dark_oak_log"
+      "item": "natures_spirit:stripped_mahogany_log"
     },
     {
-      "item": "minecraft:stripped_dark_oak_wood"
+      "item": "natures_spirit:stripped_mahogany_wood"
     }
   ],
   "result": {

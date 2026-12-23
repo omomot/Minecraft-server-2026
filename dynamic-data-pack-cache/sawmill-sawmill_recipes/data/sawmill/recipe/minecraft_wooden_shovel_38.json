@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:joshua_log"
+      "item": "hybrid-aquatic:driftwood_log"
     },
     {
-      "item": "natures_spirit:stripped_joshua_log"
+      "item": "hybrid-aquatic:driftwood_wood"
+    },
+    {
+      "item": "hybrid-aquatic:stripped_driftwood_log"
+    },
+    {
+      "item": "hybrid-aquatic:stripped_driftwood_wood"
     }
   ],
   "result": {

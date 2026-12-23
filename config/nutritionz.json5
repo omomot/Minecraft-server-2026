@@ -1,0 +1,63 @@
+{
+	"icons": {
+		// client only
+		"carbohydrateItemId": "minecraft:sugar",
+		// client only
+		"proteinItemId": "minecraft:chicken",
+		// client only
+		"fatItemId": "minecraft:porkchop",
+		// client only
+		"vitaminItemId": "minecraft:apple",
+		// client only
+		"mineralItemId": "minecraft:iron_nugget"
+	},
+	"maxNutrition": 100,
+	"negativeNutrition": 10,
+	"positiveNutrition": 90,
+	// client only
+	"posX": 162,
+	// client only
+	"posY": 5,
+	"minecraftDefaultCompat": true,
+	"fd": {
+		"fdFarmersdelightDefaultCompat": true,
+		"fdMoredelightDefaultCompat": true,
+		"fdNaturesdelightDefaultCompat": true,
+		"fdOceansdelightDefaultCompat": true,
+		"fdUbesdelightDefaultCompat": true
+	},
+	"letsdo": {
+		"letsdoAlpineWhispersDefaultCompat": true,
+		"letsdoBakeryDefaultCompat": true,
+		"letsdoBeachpartyDefaultCompat": true,
+		"letsdoBreweryDefaultCompat": true,
+		"letsdoCandlelightDefaultCompat": true,
+		"letsdoCornexpansionDefaultCompat": true,
+		"letsdoFarmcharmDefaultCompat": true,
+		"letsdoHerbalbrewsDefaultCompat": true,
+		"letsdoLllDefaultCompat": true,
+		"letsdoMeadowDefaultCompat": true,
+		"letsdoVineryDefaultCompat": true,
+		"letsdoWildernatureDefaultCompat": true
+	},
+	"misc": {
+		"adventurezDefaultCompat": true,
+		"betterendDefaultCompat": true,
+		"betternetherDefaultCompat": true,
+		"croptopiaDefaultCompat": true,
+		"dehydrationDefaultCompat": true,
+		"dehydrationmeadowDefaultCompat": true,
+		"dehydrationvineryDefaultCompat": true,
+		"farmzDefaultCompat": true,
+		"farmzfarmcharmDefaultCompat": true,
+		"fishofthievesDefaultCompat": true,
+		"livingthingsDefaultCompat": true,
+		"naturesspiritDefaultCompat": true,
+		"rosegoldequipmentDefaultCompat": true,
+		"thebumblezoneDefaultCompat": true,
+		"tideDefaultCompat": true,
+		"untamedDefaultCompat": true,
+		"wilderwildDefaultCompat": true,
+		"yungsCaveBiomesDefaultCompat": true
+	}
+}

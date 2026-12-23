@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "minecraft:cherry_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "minecraft:cherry_wood"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "minecraft:stripped_cherry_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "minecraft:stripped_cherry_wood"
     }
   ],
   "result": {

@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "betterend:umbrella_tree_planks"
+    "item": "natures_spirit:larch_planks"
   },
   "result": {
     "id": "minecraft:bowl",

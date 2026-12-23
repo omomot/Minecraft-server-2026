@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:azalea_log"
+      "item": "minecraft:jungle_log"
     },
     {
-      "item": "charm:azalea_wood"
+      "item": "minecraft:jungle_wood"
     },
     {
-      "item": "charm:stripped_azalea_log"
+      "item": "minecraft:stripped_jungle_log"
     },
     {
-      "item": "charm:stripped_azalea_wood"
+      "item": "minecraft:stripped_jungle_wood"
     }
   ],
   "result": {

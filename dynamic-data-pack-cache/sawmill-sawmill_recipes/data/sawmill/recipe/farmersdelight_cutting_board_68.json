@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:willow_log"
+      "item": "twilightforest:dark_log"
     },
     {
-      "item": "biomesoplenty:willow_wood"
+      "item": "twilightforest:dark_wood"
     },
     {
-      "item": "biomesoplenty:stripped_willow_log"
+      "item": "twilightforest:stripped_dark_log"
     },
     {
-      "item": "biomesoplenty:stripped_willow_wood"
+      "item": "twilightforest:stripped_dark_wood"
     }
   ],
   "result": {

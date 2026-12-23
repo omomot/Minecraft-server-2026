@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:sugi_log"
+      "item": "betternether:nether_sakura_log"
     },
     {
-      "item": "natures_spirit:sugi_wood"
+      "item": "betternether:nether_sakura_bark"
     },
     {
-      "item": "natures_spirit:stripped_sugi_log"
+      "item": "betternether:nether_sakura_stripped_log"
     },
     {
-      "item": "natures_spirit:stripped_sugi_wood"
+      "item": "betternether:nether_sakura_stripped_bark"
     }
   ],
   "result": {

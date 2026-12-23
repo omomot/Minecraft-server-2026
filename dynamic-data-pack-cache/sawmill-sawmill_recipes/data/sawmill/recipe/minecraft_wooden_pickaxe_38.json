@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "mynethersdelight:powdery_block"
+      "item": "hybrid-aquatic:driftwood_log"
     },
     {
-      "item": "mynethersdelight:stripped_powdery_block"
+      "item": "hybrid-aquatic:driftwood_wood"
+    },
+    {
+      "item": "hybrid-aquatic:stripped_driftwood_log"
+    },
+    {
+      "item": "hybrid-aquatic:stripped_driftwood_wood"
     }
   ],
   "result": {

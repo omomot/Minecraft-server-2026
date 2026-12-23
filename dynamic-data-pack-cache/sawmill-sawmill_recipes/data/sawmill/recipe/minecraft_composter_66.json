@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:palo_verde_log"
+      "item": "deeperdarker:blooming_stem"
     },
     {
-      "item": "natures_spirit:palo_verde_wood"
-    },
-    {
-      "item": "natures_spirit:stripped_palo_verde_log"
-    },
-    {
-      "item": "natures_spirit:stripped_palo_verde_wood"
+      "item": "deeperdarker:stripped_blooming_stem"
     }
   ],
   "result": {

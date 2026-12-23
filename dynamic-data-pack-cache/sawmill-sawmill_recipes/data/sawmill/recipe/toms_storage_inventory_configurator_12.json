@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:umbrella_tree_log"
+      "item": "charm:ebony_log"
     },
     {
-      "item": "betterend:umbrella_tree_bark"
+      "item": "charm:ebony_wood"
     },
     {
-      "item": "betterend:umbrella_tree_stripped_log"
+      "item": "charm:stripped_ebony_log"
     },
     {
-      "item": "betterend:umbrella_tree_stripped_bark"
+      "item": "charm:stripped_ebony_wood"
     }
   ],
   "result": {

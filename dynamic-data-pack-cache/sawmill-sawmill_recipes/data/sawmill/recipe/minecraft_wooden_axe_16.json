@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:mossy_glowshroom_log"
+      "item": "betterend:jellyshroom_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_bark"
+      "item": "betterend:jellyshroom_bark"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_log"
+      "item": "betterend:jellyshroom_stripped_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_bark"
+      "item": "betterend:jellyshroom_stripped_bark"
     }
   ],
   "result": {

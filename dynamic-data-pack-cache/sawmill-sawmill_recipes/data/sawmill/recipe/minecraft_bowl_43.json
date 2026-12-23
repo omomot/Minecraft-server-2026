@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:coconut_planks"
+    "item": "minecraft:mangrove_planks"
   },
   "result": {
     "id": "minecraft:bowl",

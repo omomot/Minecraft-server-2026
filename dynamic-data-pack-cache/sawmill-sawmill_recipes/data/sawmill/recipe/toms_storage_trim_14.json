@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lacugrove_log"
+      "item": "minecraft:jungle_log"
     },
     {
-      "item": "betterend:lacugrove_bark"
+      "item": "minecraft:jungle_wood"
     },
     {
-      "item": "betterend:lacugrove_stripped_log"
+      "item": "minecraft:stripped_jungle_log"
     },
     {
-      "item": "betterend:lacugrove_stripped_bark"
+      "item": "minecraft:stripped_jungle_wood"
     }
   ],
   "result": {

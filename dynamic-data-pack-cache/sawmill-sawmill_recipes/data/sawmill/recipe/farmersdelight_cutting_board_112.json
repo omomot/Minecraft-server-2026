@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:wart_log"
+      "item": "deeperdarker:blooming_stem"
     },
     {
-      "item": "betternether:wart_bark"
-    },
-    {
-      "item": "betternether:wart_stripped_log"
-    },
-    {
-      "item": "betternether:wart_stripped_bark"
+      "item": "deeperdarker:stripped_blooming_stem"
     }
   ],
   "result": {

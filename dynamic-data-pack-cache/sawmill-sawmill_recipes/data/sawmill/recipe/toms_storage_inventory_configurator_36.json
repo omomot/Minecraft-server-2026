@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:helix_tree_log"
+      "item": "twilightforest:mining_log"
     },
     {
-      "item": "betterend:helix_tree_bark"
+      "item": "twilightforest:mining_wood"
     },
     {
-      "item": "betterend:helix_tree_stripped_log"
+      "item": "twilightforest:stripped_mining_log"
     },
     {
-      "item": "betterend:helix_tree_stripped_bark"
+      "item": "twilightforest:stripped_mining_wood"
     }
   ],
   "result": {

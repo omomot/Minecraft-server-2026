@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:palm_planks"
+    "item": "betternether:wart_planks"
   },
   "result": {
     "id": "minecraft:bowl",

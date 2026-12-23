@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:empyreal_log"
+      "item": "natures_spirit:cypress_log"
     },
     {
-      "item": "biomesoplenty:empyreal_wood"
+      "item": "natures_spirit:cypress_wood"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_log"
+      "item": "natures_spirit:stripped_cypress_log"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_wood"
+      "item": "natures_spirit:stripped_cypress_wood"
     }
   ],
   "result": {

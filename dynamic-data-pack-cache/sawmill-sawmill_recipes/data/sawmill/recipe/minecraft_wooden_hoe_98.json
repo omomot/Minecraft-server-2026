@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:ebony_log"
+      "item": "biomesoplenty:empyreal_log"
     },
     {
-      "item": "charm:ebony_wood"
+      "item": "biomesoplenty:empyreal_wood"
     },
     {
-      "item": "charm:stripped_ebony_log"
+      "item": "biomesoplenty:stripped_empyreal_log"
     },
     {
-      "item": "charm:stripped_ebony_wood"
+      "item": "biomesoplenty:stripped_empyreal_wood"
     }
   ],
   "result": {

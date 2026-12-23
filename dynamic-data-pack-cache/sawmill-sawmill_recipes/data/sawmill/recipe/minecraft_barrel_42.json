@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:coconut_log"
+      "item": "aether:skyroot_log"
     },
     {
-      "item": "natures_spirit:coconut_wood"
+      "item": "aether:skyroot_wood"
     },
     {
-      "item": "natures_spirit:stripped_coconut_log"
+      "item": "aether:stripped_skyroot_log"
     },
     {
-      "item": "natures_spirit:stripped_coconut_wood"
+      "item": "aether:stripped_skyroot_wood"
     }
   ],
   "result": {

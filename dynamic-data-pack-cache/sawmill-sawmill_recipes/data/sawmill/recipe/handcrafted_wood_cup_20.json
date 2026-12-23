@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:empyreal_log"
+      "item": "minecraft:jungle_log"
     },
     {
-      "item": "biomesoplenty:empyreal_wood"
+      "item": "minecraft:jungle_wood"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_log"
+      "item": "minecraft:stripped_jungle_log"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_wood"
+      "item": "minecraft:stripped_jungle_wood"
     }
   ],
   "result": {

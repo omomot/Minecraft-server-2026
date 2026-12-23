@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:aspen_log"
+      "item": "biomesoplenty:hellbark_log"
     },
     {
-      "item": "natures_spirit:aspen_wood"
+      "item": "biomesoplenty:hellbark_wood"
     },
     {
-      "item": "natures_spirit:stripped_aspen_log"
+      "item": "biomesoplenty:stripped_hellbark_log"
     },
     {
-      "item": "natures_spirit:stripped_aspen_wood"
+      "item": "biomesoplenty:stripped_hellbark_wood"
     }
   ],
   "result": {

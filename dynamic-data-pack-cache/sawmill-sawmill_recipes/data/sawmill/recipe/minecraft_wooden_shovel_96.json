@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:willow_log"
+      "item": "betterend:dragon_tree_log"
     },
     {
-      "item": "biomesoplenty:willow_wood"
+      "item": "betterend:dragon_tree_bark"
     },
     {
-      "item": "biomesoplenty:stripped_willow_log"
+      "item": "betterend:dragon_tree_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_willow_wood"
+      "item": "betterend:dragon_tree_stripped_bark"
     }
   ],
   "result": {

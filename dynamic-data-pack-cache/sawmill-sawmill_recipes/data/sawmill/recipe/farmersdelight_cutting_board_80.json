@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:anchor_tree_log"
+      "item": "minecraft:jungle_log"
     },
     {
-      "item": "betternether:anchor_tree_bark"
+      "item": "minecraft:jungle_wood"
     },
     {
-      "item": "betternether:anchor_tree_stripped_log"
+      "item": "minecraft:stripped_jungle_log"
     },
     {
-      "item": "betternether:anchor_tree_stripped_bark"
+      "item": "minecraft:stripped_jungle_wood"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:end_lotus_log"
+      "item": "biomesoplenty:palm_log"
     },
     {
-      "item": "betterend:end_lotus_bark"
+      "item": "biomesoplenty:palm_wood"
     },
     {
-      "item": "betterend:end_lotus_stripped_log"
+      "item": "biomesoplenty:stripped_palm_log"
     },
     {
-      "item": "betterend:end_lotus_stripped_bark"
+      "item": "biomesoplenty:stripped_palm_wood"
     }
   ],
   "result": {

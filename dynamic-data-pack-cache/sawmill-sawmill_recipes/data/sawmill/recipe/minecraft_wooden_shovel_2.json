@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:mushroom_fir_log"
+      "item": "minecraft:warped_stem"
     },
     {
-      "item": "betternether:mushroom_fir_bark"
+      "item": "minecraft:warped_hyphae"
     },
     {
-      "item": "betternether:mushroom_fir_stripped_log"
+      "item": "minecraft:stripped_warped_stem"
     },
     {
-      "item": "betternether:mushroom_fir_stripped_bark"
+      "item": "minecraft:stripped_warped_hyphae"
     }
   ],
   "result": {

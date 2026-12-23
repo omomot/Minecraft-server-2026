@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:mahogany_log"
+      "item": "betterend:jellyshroom_log"
     },
     {
-      "item": "biomesoplenty:mahogany_wood"
+      "item": "betterend:jellyshroom_bark"
     },
     {
-      "item": "biomesoplenty:stripped_mahogany_log"
+      "item": "betterend:jellyshroom_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_mahogany_wood"
+      "item": "betterend:jellyshroom_stripped_bark"
     }
   ],
   "result": {

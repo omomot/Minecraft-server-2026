@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "betterend:helix_tree_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "betterend:helix_tree_bark"
+    },
+    {
+      "item": "betterend:helix_tree_stripped_log"
+    },
+    {
+      "item": "betterend:helix_tree_stripped_bark"
     }
   ],
   "result": {

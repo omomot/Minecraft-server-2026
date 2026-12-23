@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:jellyshroom_log"
+      "item": "natures_spirit:cedar_log"
     },
     {
-      "item": "betterend:jellyshroom_bark"
+      "item": "natures_spirit:cedar_wood"
     },
     {
-      "item": "betterend:jellyshroom_stripped_log"
+      "item": "natures_spirit:stripped_cedar_log"
     },
     {
-      "item": "betterend:jellyshroom_stripped_bark"
+      "item": "natures_spirit:stripped_cedar_wood"
     }
   ],
   "result": {

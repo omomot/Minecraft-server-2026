@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:palm_log"
+      "item": "natures_spirit:palo_verde_log"
     },
     {
-      "item": "biomesoplenty:palm_wood"
+      "item": "natures_spirit:palo_verde_wood"
     },
     {
-      "item": "biomesoplenty:stripped_palm_log"
+      "item": "natures_spirit:stripped_palo_verde_log"
     },
     {
-      "item": "biomesoplenty:stripped_palm_wood"
+      "item": "natures_spirit:stripped_palo_verde_wood"
     }
   ],
   "result": {

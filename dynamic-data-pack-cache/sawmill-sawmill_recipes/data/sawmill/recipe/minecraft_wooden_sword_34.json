@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:magic_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "biomesoplenty:magic_wood"
-    },
-    {
-      "item": "biomesoplenty:stripped_magic_log"
-    },
-    {
-      "item": "biomesoplenty:stripped_magic_wood"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {

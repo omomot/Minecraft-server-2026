@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:pine_planks"
+    "item": "charm:ebony_planks"
   },
   "result": {
     "id": "supplementaries:item_shelf",

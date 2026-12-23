@@ -1,19 +1,8 @@
 {
   "group": "logs",
-  "ingredient": [
-    {
-      "item": "natures_spirit:mahogany_log"
-    },
-    {
-      "item": "natures_spirit:mahogany_wood"
-    },
-    {
-      "item": "natures_spirit:stripped_mahogany_log"
-    },
-    {
-      "item": "natures_spirit:stripped_mahogany_wood"
-    }
-  ],
+  "ingredient": {
+    "item": "betternether:nether_mushroom_stem"
+  },
   "result": {
     "id": "minecraft:wooden_pickaxe",
     "count": 1

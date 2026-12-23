@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:tenanea_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "betterend:tenanea_bark"
-    },
-    {
-      "item": "betterend:tenanea_stripped_log"
-    },
-    {
-      "item": "betterend:tenanea_stripped_bark"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {

@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "aether:skyroot_log"
+      "item": "mynethersdelight:powdery_block"
     },
     {
-      "item": "aether:skyroot_wood"
-    },
-    {
-      "item": "aether:stripped_skyroot_log"
-    },
-    {
-      "item": "aether:stripped_skyroot_wood"
+      "item": "mynethersdelight:stripped_powdery_block"
     }
   ],
   "result": {

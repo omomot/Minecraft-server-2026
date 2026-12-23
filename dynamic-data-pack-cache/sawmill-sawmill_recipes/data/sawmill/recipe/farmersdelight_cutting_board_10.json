@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:pine_log"
+      "item": "betterend:end_lotus_log"
     },
     {
-      "item": "biomesoplenty:pine_wood"
+      "item": "betterend:end_lotus_bark"
     },
     {
-      "item": "biomesoplenty:stripped_pine_log"
+      "item": "betterend:end_lotus_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_pine_wood"
+      "item": "betterend:end_lotus_stripped_bark"
     }
   ],
   "result": {

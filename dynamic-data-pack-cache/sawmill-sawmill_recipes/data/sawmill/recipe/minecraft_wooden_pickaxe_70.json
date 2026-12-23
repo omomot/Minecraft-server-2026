@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lacugrove_log"
+      "item": "twilightforest:dark_log"
     },
     {
-      "item": "betterend:lacugrove_bark"
+      "item": "twilightforest:dark_wood"
     },
     {
-      "item": "betterend:lacugrove_stripped_log"
+      "item": "twilightforest:stripped_dark_log"
     },
     {
-      "item": "betterend:lacugrove_stripped_bark"
+      "item": "twilightforest:stripped_dark_wood"
     }
   ],
   "result": {

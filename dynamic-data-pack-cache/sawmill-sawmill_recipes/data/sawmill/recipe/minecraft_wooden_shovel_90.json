@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:fir_log"
+      "item": "natures_spirit:sugi_log"
     },
     {
-      "item": "biomesoplenty:fir_wood"
+      "item": "natures_spirit:sugi_wood"
     },
     {
-      "item": "biomesoplenty:stripped_fir_log"
+      "item": "natures_spirit:stripped_sugi_log"
     },
     {
-      "item": "biomesoplenty:stripped_fir_wood"
+      "item": "natures_spirit:stripped_sugi_wood"
     }
   ],
   "result": {

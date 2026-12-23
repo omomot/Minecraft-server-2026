@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "hybrid-aquatic:driftwood_log"
+      "item": "natures_spirit:ghaf_log"
     },
     {
-      "item": "hybrid-aquatic:driftwood_wood"
+      "item": "natures_spirit:ghaf_wood"
     },
     {
-      "item": "hybrid-aquatic:stripped_driftwood_log"
+      "item": "natures_spirit:stripped_ghaf_log"
     },
     {
-      "item": "hybrid-aquatic:stripped_driftwood_wood"
+      "item": "natures_spirit:stripped_ghaf_wood"
     }
   ],
   "result": {

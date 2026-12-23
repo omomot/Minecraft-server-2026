@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:echo_log"
+      "item": "charm:azalea_log"
     },
     {
-      "item": "deeperdarker:echo_wood"
+      "item": "charm:azalea_wood"
     },
     {
-      "item": "deeperdarker:stripped_echo_log"
+      "item": "charm:stripped_azalea_log"
     },
     {
-      "item": "deeperdarker:stripped_echo_wood"
+      "item": "charm:stripped_azalea_wood"
     }
   ],
   "result": {

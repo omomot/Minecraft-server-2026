@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:birch_log"
+      "item": "biomesoplenty:mahogany_log"
     },
     {
-      "item": "minecraft:birch_wood"
+      "item": "biomesoplenty:mahogany_wood"
     },
     {
-      "item": "minecraft:stripped_birch_log"
+      "item": "biomesoplenty:stripped_mahogany_log"
     },
     {
-      "item": "minecraft:stripped_birch_wood"
+      "item": "biomesoplenty:stripped_mahogany_wood"
     }
   ],
   "result": {

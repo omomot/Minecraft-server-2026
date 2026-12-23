@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "mynethersdelight:powdery_block"
+      "item": "biomesoplenty:jacaranda_log"
     },
     {
-      "item": "mynethersdelight:stripped_powdery_block"
+      "item": "biomesoplenty:jacaranda_wood"
+    },
+    {
+      "item": "biomesoplenty:stripped_jacaranda_log"
+    },
+    {
+      "item": "biomesoplenty:stripped_jacaranda_wood"
     }
   ],
   "result": {

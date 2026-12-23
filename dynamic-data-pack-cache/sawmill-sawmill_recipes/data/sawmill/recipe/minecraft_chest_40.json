@@ -2,22 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:hellbark_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "biomesoplenty:hellbark_wood"
-    },
-    {
-      "item": "biomesoplenty:stripped_hellbark_log"
-    },
-    {
-      "item": "biomesoplenty:stripped_hellbark_wood"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {
     "id": "minecraft:chest",
     "count": 1
   },
-  "ingredient_count": 2,
+  "ingredient_count": 4,
   "type": "sawmill:woodcutting"
 }

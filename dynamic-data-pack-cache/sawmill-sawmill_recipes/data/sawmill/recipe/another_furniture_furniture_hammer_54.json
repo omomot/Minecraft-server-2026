@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:coconut_log"
+      "item": "charm:azalea_log"
     },
     {
-      "item": "natures_spirit:coconut_wood"
+      "item": "charm:azalea_wood"
     },
     {
-      "item": "natures_spirit:stripped_coconut_log"
+      "item": "charm:stripped_azalea_log"
     },
     {
-      "item": "natures_spirit:stripped_coconut_wood"
+      "item": "charm:stripped_azalea_wood"
     }
   ],
   "result": {

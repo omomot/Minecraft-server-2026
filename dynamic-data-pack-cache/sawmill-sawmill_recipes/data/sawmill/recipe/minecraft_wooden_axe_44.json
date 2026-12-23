@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "twilightforest:twilight_oak_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "twilightforest:twilight_oak_wood"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "twilightforest:stripped_twilight_oak_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "twilightforest:stripped_twilight_oak_wood"
     }
   ],
   "result": {

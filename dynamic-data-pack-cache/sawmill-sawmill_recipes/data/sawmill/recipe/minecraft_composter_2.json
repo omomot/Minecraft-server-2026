@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:redwood_log"
+      "item": "minecraft:warped_stem"
     },
     {
-      "item": "natures_spirit:redwood_wood"
+      "item": "minecraft:warped_hyphae"
     },
     {
-      "item": "natures_spirit:stripped_redwood_log"
+      "item": "minecraft:stripped_warped_stem"
     },
     {
-      "item": "natures_spirit:stripped_redwood_wood"
+      "item": "minecraft:stripped_warped_hyphae"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:birch_log"
+      "item": "betterend:tenanea_log"
     },
     {
-      "item": "minecraft:birch_wood"
+      "item": "betterend:tenanea_bark"
     },
     {
-      "item": "minecraft:stripped_birch_log"
+      "item": "betterend:tenanea_stripped_log"
     },
     {
-      "item": "minecraft:stripped_birch_wood"
+      "item": "betterend:tenanea_stripped_bark"
     }
   ],
   "result": {

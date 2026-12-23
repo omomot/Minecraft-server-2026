@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:azalea_log"
+      "item": "biomesoplenty:hellbark_log"
     },
     {
-      "item": "charm:azalea_wood"
+      "item": "biomesoplenty:hellbark_wood"
     },
     {
-      "item": "charm:stripped_azalea_log"
+      "item": "biomesoplenty:stripped_hellbark_log"
     },
     {
-      "item": "charm:stripped_azalea_wood"
+      "item": "biomesoplenty:stripped_hellbark_wood"
     }
   ],
   "result": {

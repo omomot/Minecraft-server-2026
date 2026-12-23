@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "betternether:willow_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "betternether:willow_bark"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "betternether:willow_stripped_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "betternether:willow_stripped_bark"
     }
   ],
   "result": {

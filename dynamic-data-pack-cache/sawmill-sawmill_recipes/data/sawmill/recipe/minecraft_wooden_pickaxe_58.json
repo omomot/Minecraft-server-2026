@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:mushroom_fir_log"
+      "item": "betternether:wart_log"
     },
     {
-      "item": "betternether:mushroom_fir_bark"
+      "item": "betternether:wart_bark"
     },
     {
-      "item": "betternether:mushroom_fir_stripped_log"
+      "item": "betternether:wart_stripped_log"
     },
     {
-      "item": "betternether:mushroom_fir_stripped_bark"
+      "item": "betternether:wart_stripped_bark"
     }
   ],
   "result": {

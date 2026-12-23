@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:fir_log"
+      "item": "biomesoplenty:mahogany_log"
     },
     {
-      "item": "natures_spirit:fir_wood"
+      "item": "biomesoplenty:mahogany_wood"
     },
     {
-      "item": "natures_spirit:stripped_fir_log"
+      "item": "biomesoplenty:stripped_mahogany_log"
     },
     {
-      "item": "natures_spirit:stripped_fir_wood"
+      "item": "biomesoplenty:stripped_mahogany_wood"
     }
   ],
   "result": {

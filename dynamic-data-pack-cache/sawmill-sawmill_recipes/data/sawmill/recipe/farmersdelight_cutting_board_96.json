@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:ebony_log"
+      "item": "betternether:mushroom_fir_log"
     },
     {
-      "item": "charm:ebony_wood"
+      "item": "betternether:mushroom_fir_bark"
     },
     {
-      "item": "charm:stripped_ebony_log"
+      "item": "betternether:mushroom_fir_stripped_log"
     },
     {
-      "item": "charm:stripped_ebony_wood"
+      "item": "betternether:mushroom_fir_stripped_bark"
     }
   ],
   "result": {

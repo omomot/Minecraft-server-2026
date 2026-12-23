@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:tenanea_log"
+      "item": "biomesoplenty:empyreal_log"
     },
     {
-      "item": "betterend:tenanea_bark"
+      "item": "biomesoplenty:empyreal_wood"
     },
     {
-      "item": "betterend:tenanea_stripped_log"
+      "item": "biomesoplenty:stripped_empyreal_log"
     },
     {
-      "item": "betterend:tenanea_stripped_bark"
+      "item": "biomesoplenty:stripped_empyreal_wood"
     }
   ],
   "result": {

@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:dead_planks"
+    "item": "natures_spirit:fir_planks"
   },
   "result": {
     "id": "minecraft:bowl",

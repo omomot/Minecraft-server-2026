@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "biomesoplenty:willow_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "biomesoplenty:willow_wood"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "biomesoplenty:stripped_willow_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "biomesoplenty:stripped_willow_wood"
     }
   ],
   "result": {

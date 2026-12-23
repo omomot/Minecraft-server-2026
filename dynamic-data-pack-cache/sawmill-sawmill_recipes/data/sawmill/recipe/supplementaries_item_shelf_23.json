@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:mahogany_planks"
+    "item": "biomesoplenty:dead_planks"
   },
   "result": {
     "id": "supplementaries:item_shelf",

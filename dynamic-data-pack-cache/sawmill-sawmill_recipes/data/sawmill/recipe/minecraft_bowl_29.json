@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "betterend:dragon_tree_planks"
+    "item": "natures_spirit:aspen_planks"
   },
   "result": {
     "id": "minecraft:bowl",

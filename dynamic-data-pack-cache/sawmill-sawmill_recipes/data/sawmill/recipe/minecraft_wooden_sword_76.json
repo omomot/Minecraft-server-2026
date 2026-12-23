@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:bamboo_block"
+      "item": "natures_spirit:redwood_log"
     },
     {
-      "item": "minecraft:stripped_bamboo_block"
+      "item": "natures_spirit:redwood_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_redwood_log"
+    },
+    {
+      "item": "natures_spirit:stripped_redwood_wood"
     }
   ],
   "result": {

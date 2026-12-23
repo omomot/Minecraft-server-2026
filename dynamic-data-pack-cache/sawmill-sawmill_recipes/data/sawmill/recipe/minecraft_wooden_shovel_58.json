@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:rubeus_log"
+      "item": "betternether:wart_log"
     },
     {
-      "item": "betternether:rubeus_bark"
+      "item": "betternether:wart_bark"
     },
     {
-      "item": "betternether:rubeus_stripped_log"
+      "item": "betternether:wart_stripped_log"
     },
     {
-      "item": "betternether:rubeus_stripped_bark"
+      "item": "betternether:wart_stripped_bark"
     }
   ],
   "result": {

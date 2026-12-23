@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:larch_log"
+      "item": "betterend:jellyshroom_log"
     },
     {
-      "item": "natures_spirit:larch_wood"
+      "item": "betterend:jellyshroom_bark"
     },
     {
-      "item": "natures_spirit:stripped_larch_log"
+      "item": "betterend:jellyshroom_stripped_log"
     },
     {
-      "item": "natures_spirit:stripped_larch_wood"
+      "item": "betterend:jellyshroom_stripped_bark"
     }
   ],
   "result": {

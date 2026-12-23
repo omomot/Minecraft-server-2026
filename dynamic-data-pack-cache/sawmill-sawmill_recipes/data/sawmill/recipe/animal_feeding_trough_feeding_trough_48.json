@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:fir_log"
+      "item": "deeperdarker:echo_log"
     },
     {
-      "item": "natures_spirit:fir_wood"
+      "item": "deeperdarker:echo_wood"
     },
     {
-      "item": "natures_spirit:stripped_fir_log"
+      "item": "deeperdarker:stripped_echo_log"
     },
     {
-      "item": "natures_spirit:stripped_fir_wood"
+      "item": "deeperdarker:stripped_echo_wood"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:ghaf_log"
+      "item": "betterend:mossy_glowshroom_log"
     },
     {
-      "item": "natures_spirit:ghaf_wood"
+      "item": "betterend:mossy_glowshroom_bark"
     },
     {
-      "item": "natures_spirit:stripped_ghaf_log"
+      "item": "betterend:mossy_glowshroom_stripped_log"
     },
     {
-      "item": "natures_spirit:stripped_ghaf_wood"
+      "item": "betterend:mossy_glowshroom_stripped_bark"
     }
   ],
   "result": {

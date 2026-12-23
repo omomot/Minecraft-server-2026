@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:palo_verde_planks"
+    "item": "biomesoplenty:jacaranda_planks"
   },
   "result": {
     "id": "minecraft:bowl",

@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:redwood_planks"
+    "item": "betterend:mossy_glowshroom_planks"
   },
   "result": {
     "id": "minecraft:bowl",

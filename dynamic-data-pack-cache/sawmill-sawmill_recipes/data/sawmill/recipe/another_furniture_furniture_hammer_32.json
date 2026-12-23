@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:empyreal_log"
+      "item": "biomesoplenty:umbran_log"
     },
     {
-      "item": "biomesoplenty:empyreal_wood"
+      "item": "biomesoplenty:umbran_wood"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_log"
+      "item": "biomesoplenty:stripped_umbran_log"
     },
     {
-      "item": "biomesoplenty:stripped_empyreal_wood"
+      "item": "biomesoplenty:stripped_umbran_wood"
     }
   ],
   "result": {

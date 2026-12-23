@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "betterend:jellyshroom_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "betterend:jellyshroom_bark"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "betterend:jellyshroom_stripped_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "betterend:jellyshroom_stripped_bark"
     }
   ],
   "result": {

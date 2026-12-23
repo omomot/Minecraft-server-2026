@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:ebony_log"
+      "item": "natures_spirit:mahogany_log"
     },
     {
-      "item": "charm:ebony_wood"
+      "item": "natures_spirit:mahogany_wood"
     },
     {
-      "item": "charm:stripped_ebony_log"
+      "item": "natures_spirit:stripped_mahogany_log"
     },
     {
-      "item": "charm:stripped_ebony_wood"
+      "item": "natures_spirit:stripped_mahogany_wood"
     }
   ],
   "result": {

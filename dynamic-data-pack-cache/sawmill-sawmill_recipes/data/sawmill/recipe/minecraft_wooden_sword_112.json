@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:maple_log"
+      "item": "deeperdarker:blooming_stem"
     },
     {
-      "item": "biomesoplenty:maple_wood"
-    },
-    {
-      "item": "biomesoplenty:stripped_maple_log"
-    },
-    {
-      "item": "biomesoplenty:stripped_maple_wood"
+      "item": "deeperdarker:stripped_blooming_stem"
     }
   ],
   "result": {

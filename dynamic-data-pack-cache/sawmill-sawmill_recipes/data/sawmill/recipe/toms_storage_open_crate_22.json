@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "mynethersdelight:powdery_block"
+      "item": "betterend:tenanea_log"
     },
     {
-      "item": "mynethersdelight:stripped_powdery_block"
+      "item": "betterend:tenanea_bark"
+    },
+    {
+      "item": "betterend:tenanea_stripped_log"
+    },
+    {
+      "item": "betterend:tenanea_stripped_bark"
     }
   ],
   "result": {

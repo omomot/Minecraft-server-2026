@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "hybrid-aquatic:driftwood_planks"
+    "item": "charm:ebony_planks"
   },
   "result": {
     "id": "minecraft:bowl",

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:nether_sakura_log"
+      "item": "natures_spirit:aspen_log"
     },
     {
-      "item": "betternether:nether_sakura_bark"
+      "item": "natures_spirit:aspen_wood"
     },
     {
-      "item": "betternether:nether_sakura_stripped_log"
+      "item": "natures_spirit:stripped_aspen_log"
     },
     {
-      "item": "betternether:nether_sakura_stripped_bark"
+      "item": "natures_spirit:stripped_aspen_wood"
     }
   ],
   "result": {

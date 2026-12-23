@@ -2,21 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:mahogany_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "biomesoplenty:mahogany_wood"
-    },
-    {
-      "item": "biomesoplenty:stripped_mahogany_log"
-    },
-    {
-      "item": "biomesoplenty:stripped_mahogany_wood"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {
     "id": "minecraft:chiseled_bookshelf",
     "count": 1
   },
+  "ingredient_count": 3,
   "type": "sawmill:woodcutting"
 }

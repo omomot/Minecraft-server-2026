@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "natures_spirit:cypress_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "natures_spirit:cypress_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_cypress_log"
+    },
+    {
+      "item": "natures_spirit:stripped_cypress_wood"
     }
   ],
   "result": {

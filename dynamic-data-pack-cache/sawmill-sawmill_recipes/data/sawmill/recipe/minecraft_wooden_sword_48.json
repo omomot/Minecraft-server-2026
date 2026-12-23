@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lucernia_log"
+      "item": "charm:azalea_log"
     },
     {
-      "item": "betterend:lucernia_bark"
+      "item": "charm:azalea_wood"
     },
     {
-      "item": "betterend:lucernia_stripped_log"
+      "item": "charm:stripped_azalea_log"
     },
     {
-      "item": "betterend:lucernia_stripped_bark"
+      "item": "charm:stripped_azalea_wood"
     }
   ],
   "result": {

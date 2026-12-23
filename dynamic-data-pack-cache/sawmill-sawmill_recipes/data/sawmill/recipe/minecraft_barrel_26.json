@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:ebony_log"
+      "item": "natures_spirit:cypress_log"
     },
     {
-      "item": "charm:ebony_wood"
+      "item": "natures_spirit:cypress_wood"
     },
     {
-      "item": "charm:stripped_ebony_log"
+      "item": "natures_spirit:stripped_cypress_log"
     },
     {
-      "item": "charm:stripped_ebony_wood"
+      "item": "natures_spirit:stripped_cypress_wood"
     }
   ],
   "result": {

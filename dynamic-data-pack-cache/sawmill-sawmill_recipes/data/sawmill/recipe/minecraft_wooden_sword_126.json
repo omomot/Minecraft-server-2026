@@ -1,8 +1,19 @@
 {
   "group": "logs",
-  "ingredient": {
-    "item": "betternether:nether_mushroom_stem"
-  },
+  "ingredient": [
+    {
+      "item": "betterend:tenanea_log"
+    },
+    {
+      "item": "betterend:tenanea_bark"
+    },
+    {
+      "item": "betterend:tenanea_stripped_log"
+    },
+    {
+      "item": "betterend:tenanea_stripped_bark"
+    }
+  ],
   "result": {
     "id": "minecraft:wooden_sword",
     "count": 1

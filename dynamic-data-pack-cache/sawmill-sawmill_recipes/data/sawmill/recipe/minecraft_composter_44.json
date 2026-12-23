@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:jacaranda_log"
+      "item": "aether:skyroot_log"
     },
     {
-      "item": "biomesoplenty:jacaranda_wood"
+      "item": "aether:skyroot_wood"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_log"
+      "item": "aether:stripped_skyroot_log"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_wood"
+      "item": "aether:stripped_skyroot_wood"
     }
   ],
   "result": {

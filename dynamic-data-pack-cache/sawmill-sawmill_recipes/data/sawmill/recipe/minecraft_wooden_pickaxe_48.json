@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:maple_log"
+      "item": "charm:azalea_log"
     },
     {
-      "item": "natures_spirit:maple_wood"
+      "item": "charm:azalea_wood"
     },
     {
-      "item": "natures_spirit:stripped_maple_log"
+      "item": "charm:stripped_azalea_log"
     },
     {
-      "item": "natures_spirit:stripped_maple_wood"
+      "item": "charm:stripped_azalea_wood"
     }
   ],
   "result": {

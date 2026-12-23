@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "charm:azalea_planks"
+    "item": "betterend:end_lotus_planks"
   },
   "result": {
     "id": "minecraft:bowl",

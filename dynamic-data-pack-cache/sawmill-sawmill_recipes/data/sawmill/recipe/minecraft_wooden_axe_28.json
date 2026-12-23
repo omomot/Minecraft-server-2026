@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:dragon_tree_log"
+      "item": "natures_spirit:aspen_log"
     },
     {
-      "item": "betterend:dragon_tree_bark"
+      "item": "natures_spirit:aspen_wood"
     },
     {
-      "item": "betterend:dragon_tree_stripped_log"
+      "item": "natures_spirit:stripped_aspen_log"
     },
     {
-      "item": "betterend:dragon_tree_stripped_bark"
+      "item": "natures_spirit:stripped_aspen_wood"
     }
   ],
   "result": {

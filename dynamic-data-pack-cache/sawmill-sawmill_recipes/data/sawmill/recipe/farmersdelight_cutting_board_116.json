@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:palo_verde_log"
+      "item": "betterend:lucernia_log"
     },
     {
-      "item": "natures_spirit:palo_verde_wood"
+      "item": "betterend:lucernia_bark"
     },
     {
-      "item": "natures_spirit:stripped_palo_verde_log"
+      "item": "betterend:lucernia_stripped_log"
     },
     {
-      "item": "natures_spirit:stripped_palo_verde_wood"
+      "item": "betterend:lucernia_stripped_bark"
     }
   ],
   "result": {

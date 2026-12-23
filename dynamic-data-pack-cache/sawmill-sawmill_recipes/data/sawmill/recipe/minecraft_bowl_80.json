@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "natures_spirit:ghaf_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "natures_spirit:ghaf_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_ghaf_log"
+    },
+    {
+      "item": "natures_spirit:stripped_ghaf_wood"
     }
   ],
   "result": {

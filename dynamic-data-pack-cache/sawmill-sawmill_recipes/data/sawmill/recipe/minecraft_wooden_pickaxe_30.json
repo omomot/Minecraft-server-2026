@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:dark_oak_log"
+      "item": "betterend:lacugrove_log"
     },
     {
-      "item": "minecraft:dark_oak_wood"
+      "item": "betterend:lacugrove_bark"
     },
     {
-      "item": "minecraft:stripped_dark_oak_log"
+      "item": "betterend:lacugrove_stripped_log"
     },
     {
-      "item": "minecraft:stripped_dark_oak_wood"
+      "item": "betterend:lacugrove_stripped_bark"
     }
   ],
   "result": {

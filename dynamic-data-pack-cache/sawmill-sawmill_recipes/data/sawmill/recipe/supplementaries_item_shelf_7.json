@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:wisteria_planks"
+    "item": "natures_spirit:larch_planks"
   },
   "result": {
     "id": "supplementaries:item_shelf",

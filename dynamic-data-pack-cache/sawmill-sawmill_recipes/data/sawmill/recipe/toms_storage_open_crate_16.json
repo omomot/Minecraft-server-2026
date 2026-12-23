@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:rubeus_log"
+      "item": "minecraft:acacia_log"
     },
     {
-      "item": "betternether:rubeus_bark"
+      "item": "minecraft:acacia_wood"
     },
     {
-      "item": "betternether:rubeus_stripped_log"
+      "item": "minecraft:stripped_acacia_log"
     },
     {
-      "item": "betternether:rubeus_stripped_bark"
+      "item": "minecraft:stripped_acacia_wood"
     }
   ],
   "result": {

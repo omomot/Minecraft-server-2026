@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:redwood_log"
+      "item": "minecraft:pale_oak_log"
     },
     {
-      "item": "biomesoplenty:redwood_wood"
+      "item": "minecraft:pale_oak_wood"
     },
     {
-      "item": "biomesoplenty:stripped_redwood_log"
+      "item": "minecraft:stripped_pale_oak_log"
     },
     {
-      "item": "biomesoplenty:stripped_redwood_wood"
+      "item": "minecraft:stripped_pale_oak_wood"
     }
   ],
   "result": {

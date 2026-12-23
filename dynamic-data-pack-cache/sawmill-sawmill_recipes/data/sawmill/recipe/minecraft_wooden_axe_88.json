@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:redwood_log"
+      "item": "betterend:mossy_glowshroom_log"
     },
     {
-      "item": "biomesoplenty:redwood_wood"
+      "item": "betterend:mossy_glowshroom_bark"
     },
     {
-      "item": "biomesoplenty:stripped_redwood_log"
+      "item": "betterend:mossy_glowshroom_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_redwood_wood"
+      "item": "betterend:mossy_glowshroom_stripped_bark"
     }
   ],
   "result": {

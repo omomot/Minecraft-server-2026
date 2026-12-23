@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:pythadendron_log"
+      "item": "minecraft:birch_log"
     },
     {
-      "item": "betterend:pythadendron_bark"
+      "item": "minecraft:birch_wood"
     },
     {
-      "item": "betterend:pythadendron_stripped_log"
+      "item": "minecraft:stripped_birch_log"
     },
     {
-      "item": "betterend:pythadendron_stripped_bark"
+      "item": "minecraft:stripped_birch_wood"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:willow_log"
+      "item": "minecraft:jungle_log"
     },
     {
-      "item": "betternether:willow_bark"
+      "item": "minecraft:jungle_wood"
     },
     {
-      "item": "betternether:willow_stripped_log"
+      "item": "minecraft:stripped_jungle_log"
     },
     {
-      "item": "betternether:willow_stripped_bark"
+      "item": "minecraft:stripped_jungle_wood"
     }
   ],
   "result": {

@@ -1,8 +1,19 @@
 {
   "group": "logs",
-  "ingredient": {
-    "item": "betternether:nether_mushroom_stem"
-  },
+  "ingredient": [
+    {
+      "item": "biomesoplenty:dead_log"
+    },
+    {
+      "item": "biomesoplenty:dead_wood"
+    },
+    {
+      "item": "biomesoplenty:stripped_dead_log"
+    },
+    {
+      "item": "biomesoplenty:stripped_dead_wood"
+    }
+  ],
   "result": {
     "id": "minecraft:wooden_shovel",
     "count": 1

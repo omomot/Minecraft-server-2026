@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:willow_log"
+      "item": "biomesoplenty:redwood_log"
     },
     {
-      "item": "biomesoplenty:willow_wood"
+      "item": "biomesoplenty:redwood_wood"
     },
     {
-      "item": "biomesoplenty:stripped_willow_log"
+      "item": "biomesoplenty:stripped_redwood_log"
     },
     {
-      "item": "biomesoplenty:stripped_willow_wood"
+      "item": "biomesoplenty:stripped_redwood_wood"
     }
   ],
   "result": {

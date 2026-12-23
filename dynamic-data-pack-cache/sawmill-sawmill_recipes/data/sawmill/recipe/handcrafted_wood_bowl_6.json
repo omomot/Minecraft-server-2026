@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:wisteria_log"
+      "item": "twilightforest:sorting_log"
     },
     {
-      "item": "natures_spirit:wisteria_wood"
+      "item": "twilightforest:sorting_wood"
     },
     {
-      "item": "natures_spirit:stripped_wisteria_log"
+      "item": "twilightforest:stripped_sorting_log"
     },
     {
-      "item": "natures_spirit:stripped_wisteria_wood"
+      "item": "twilightforest:stripped_sorting_wood"
     }
   ],
   "result": {

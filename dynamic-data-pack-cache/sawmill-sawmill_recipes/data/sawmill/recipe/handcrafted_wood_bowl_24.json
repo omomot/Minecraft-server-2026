@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:cedar_log"
+      "item": "biomesoplenty:dead_log"
     },
     {
-      "item": "natures_spirit:cedar_wood"
+      "item": "biomesoplenty:dead_wood"
     },
     {
-      "item": "natures_spirit:stripped_cedar_log"
+      "item": "biomesoplenty:stripped_dead_log"
     },
     {
-      "item": "natures_spirit:stripped_cedar_wood"
+      "item": "biomesoplenty:stripped_dead_wood"
     }
   ],
   "result": {

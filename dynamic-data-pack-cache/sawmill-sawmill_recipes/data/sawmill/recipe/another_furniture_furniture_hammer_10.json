@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:pine_log"
+      "item": "biomesoplenty:hellbark_log"
     },
     {
-      "item": "biomesoplenty:pine_wood"
+      "item": "biomesoplenty:hellbark_wood"
     },
     {
-      "item": "biomesoplenty:stripped_pine_log"
+      "item": "biomesoplenty:stripped_hellbark_log"
     },
     {
-      "item": "biomesoplenty:stripped_pine_wood"
+      "item": "biomesoplenty:stripped_hellbark_wood"
     }
   ],
   "result": {

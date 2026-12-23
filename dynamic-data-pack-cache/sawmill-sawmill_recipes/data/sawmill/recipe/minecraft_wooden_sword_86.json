@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lacugrove_log"
+      "item": "biomesoplenty:magic_log"
     },
     {
-      "item": "betterend:lacugrove_bark"
+      "item": "biomesoplenty:magic_wood"
     },
     {
-      "item": "betterend:lacugrove_stripped_log"
+      "item": "biomesoplenty:stripped_magic_log"
     },
     {
-      "item": "betterend:lacugrove_stripped_bark"
+      "item": "biomesoplenty:stripped_magic_wood"
     }
   ],
   "result": {

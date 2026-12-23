@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:hellbark_log"
+      "item": "deeperdarker:echo_log"
     },
     {
-      "item": "biomesoplenty:hellbark_wood"
+      "item": "deeperdarker:echo_wood"
     },
     {
-      "item": "biomesoplenty:stripped_hellbark_log"
+      "item": "deeperdarker:stripped_echo_log"
     },
     {
-      "item": "biomesoplenty:stripped_hellbark_wood"
+      "item": "deeperdarker:stripped_echo_wood"
     }
   ],
   "result": {

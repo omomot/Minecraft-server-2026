@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:joshua_log"
+      "item": "twilightforest:mangrove_log"
     },
     {
-      "item": "natures_spirit:stripped_joshua_log"
+      "item": "twilightforest:mangrove_wood"
+    },
+    {
+      "item": "twilightforest:stripped_mangrove_log"
+    },
+    {
+      "item": "twilightforest:stripped_mangrove_wood"
     }
   ],
   "result": {

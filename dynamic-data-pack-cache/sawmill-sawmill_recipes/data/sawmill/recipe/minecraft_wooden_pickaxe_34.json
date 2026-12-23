@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:helix_tree_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "betterend:helix_tree_bark"
-    },
-    {
-      "item": "betterend:helix_tree_stripped_log"
-    },
-    {
-      "item": "betterend:helix_tree_stripped_bark"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {

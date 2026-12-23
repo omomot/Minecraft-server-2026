@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:warped_stem"
+      "item": "charm:azalea_log"
     },
     {
-      "item": "minecraft:warped_hyphae"
+      "item": "charm:azalea_wood"
     },
     {
-      "item": "minecraft:stripped_warped_stem"
+      "item": "charm:stripped_azalea_log"
     },
     {
-      "item": "minecraft:stripped_warped_hyphae"
+      "item": "charm:stripped_azalea_wood"
     }
   ],
   "result": {

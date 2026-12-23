@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:jacaranda_log"
+      "item": "minecraft:crimson_stem"
     },
     {
-      "item": "biomesoplenty:jacaranda_wood"
+      "item": "minecraft:crimson_hyphae"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_log"
+      "item": "minecraft:stripped_crimson_stem"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_wood"
+      "item": "minecraft:stripped_crimson_hyphae"
     }
   ],
   "result": {

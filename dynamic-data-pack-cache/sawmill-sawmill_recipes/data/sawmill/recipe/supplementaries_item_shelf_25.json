@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:larch_planks"
+    "item": "minecraft:bamboo_planks"
   },
   "result": {
     "id": "supplementaries:item_shelf",

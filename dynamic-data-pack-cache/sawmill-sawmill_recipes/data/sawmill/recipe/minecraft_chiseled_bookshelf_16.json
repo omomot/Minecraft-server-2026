@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "hybrid-aquatic:driftwood_log"
+      "item": "minecraft:birch_log"
     },
     {
-      "item": "hybrid-aquatic:driftwood_wood"
+      "item": "minecraft:birch_wood"
     },
     {
-      "item": "hybrid-aquatic:stripped_driftwood_log"
+      "item": "minecraft:stripped_birch_log"
     },
     {
-      "item": "hybrid-aquatic:stripped_driftwood_wood"
+      "item": "minecraft:stripped_birch_wood"
     }
   ],
   "result": {

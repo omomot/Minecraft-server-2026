@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:mahogany_log"
+      "item": "twilightforest:transformation_log"
     },
     {
-      "item": "biomesoplenty:mahogany_wood"
+      "item": "twilightforest:transformation_wood"
     },
     {
-      "item": "biomesoplenty:stripped_mahogany_log"
+      "item": "twilightforest:stripped_transformation_log"
     },
     {
-      "item": "biomesoplenty:stripped_mahogany_wood"
+      "item": "twilightforest:stripped_transformation_wood"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:helix_tree_log"
+      "item": "minecraft:acacia_log"
     },
     {
-      "item": "betterend:helix_tree_bark"
+      "item": "minecraft:acacia_wood"
     },
     {
-      "item": "betterend:helix_tree_stripped_log"
+      "item": "minecraft:stripped_acacia_log"
     },
     {
-      "item": "betterend:helix_tree_stripped_bark"
+      "item": "minecraft:stripped_acacia_wood"
     }
   ],
   "result": {

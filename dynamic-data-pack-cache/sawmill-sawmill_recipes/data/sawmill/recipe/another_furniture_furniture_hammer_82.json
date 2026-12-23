@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:fir_log"
+      "item": "deeperdarker:echo_log"
     },
     {
-      "item": "biomesoplenty:fir_wood"
+      "item": "deeperdarker:echo_wood"
     },
     {
-      "item": "biomesoplenty:stripped_fir_log"
+      "item": "deeperdarker:stripped_echo_log"
     },
     {
-      "item": "biomesoplenty:stripped_fir_wood"
+      "item": "deeperdarker:stripped_echo_wood"
     }
   ],
   "result": {

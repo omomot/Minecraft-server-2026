@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:mossy_glowshroom_log"
+      "item": "twilightforest:time_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_bark"
+      "item": "twilightforest:time_wood"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_log"
+      "item": "twilightforest:stripped_time_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_bark"
+      "item": "twilightforest:stripped_time_wood"
     }
   ],
   "result": {

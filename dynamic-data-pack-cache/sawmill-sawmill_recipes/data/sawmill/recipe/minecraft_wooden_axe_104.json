@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:wart_log"
+      "item": "twilightforest:canopy_log"
     },
     {
-      "item": "betternether:wart_bark"
+      "item": "twilightforest:canopy_wood"
     },
     {
-      "item": "betternether:wart_stripped_log"
+      "item": "twilightforest:stripped_canopy_log"
     },
     {
-      "item": "betternether:wart_stripped_bark"
+      "item": "twilightforest:stripped_canopy_wood"
     }
   ],
   "result": {

@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:joshua_log"
+      "item": "biomesoplenty:dead_log"
     },
     {
-      "item": "natures_spirit:stripped_joshua_log"
+      "item": "biomesoplenty:dead_wood"
+    },
+    {
+      "item": "biomesoplenty:stripped_dead_log"
+    },
+    {
+      "item": "biomesoplenty:stripped_dead_wood"
     }
   ],
   "result": {

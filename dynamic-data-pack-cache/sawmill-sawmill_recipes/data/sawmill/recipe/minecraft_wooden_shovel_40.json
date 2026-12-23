@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:hellbark_log"
+      "item": "betternether:stalagnate_log"
     },
     {
-      "item": "biomesoplenty:hellbark_wood"
+      "item": "betternether:stalagnate_bark"
     },
     {
-      "item": "biomesoplenty:stripped_hellbark_log"
+      "item": "betternether:stalagnate_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_hellbark_wood"
+      "item": "betternether:stalagnate_stripped_bark"
     }
   ],
   "result": {

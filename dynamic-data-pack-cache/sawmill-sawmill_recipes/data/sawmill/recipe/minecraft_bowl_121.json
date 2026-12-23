@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "betternether:nether_mushroom_planks"
+    "item": "twilightforest:mangrove_planks"
   },
   "result": {
     "id": "minecraft:bowl",

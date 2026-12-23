@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:end_lotus_log"
+      "item": "betternether:mushroom_fir_log"
     },
     {
-      "item": "betterend:end_lotus_bark"
+      "item": "betternether:mushroom_fir_bark"
     },
     {
-      "item": "betterend:end_lotus_stripped_log"
+      "item": "betternether:mushroom_fir_stripped_log"
     },
     {
-      "item": "betterend:end_lotus_stripped_bark"
+      "item": "betternether:mushroom_fir_stripped_bark"
     }
   ],
   "result": {

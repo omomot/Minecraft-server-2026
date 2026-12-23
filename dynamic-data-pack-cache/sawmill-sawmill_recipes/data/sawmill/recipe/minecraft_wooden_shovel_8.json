@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:pine_log"
+      "item": "twilightforest:sorting_log"
     },
     {
-      "item": "biomesoplenty:pine_wood"
+      "item": "twilightforest:sorting_wood"
     },
     {
-      "item": "biomesoplenty:stripped_pine_log"
+      "item": "twilightforest:stripped_sorting_log"
     },
     {
-      "item": "biomesoplenty:stripped_pine_wood"
+      "item": "twilightforest:stripped_sorting_wood"
     }
   ],
   "result": {

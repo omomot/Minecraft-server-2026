@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:jacaranda_log"
+      "item": "betterend:lacugrove_log"
     },
     {
-      "item": "biomesoplenty:jacaranda_wood"
+      "item": "betterend:lacugrove_bark"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_log"
+      "item": "betterend:lacugrove_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_jacaranda_wood"
+      "item": "betterend:lacugrove_stripped_bark"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:anchor_tree_log"
+      "item": "betterend:end_lotus_log"
     },
     {
-      "item": "betternether:anchor_tree_bark"
+      "item": "betterend:end_lotus_bark"
     },
     {
-      "item": "betternether:anchor_tree_stripped_log"
+      "item": "betterend:end_lotus_stripped_log"
     },
     {
-      "item": "betternether:anchor_tree_stripped_bark"
+      "item": "betterend:end_lotus_stripped_bark"
     }
   ],
   "result": {

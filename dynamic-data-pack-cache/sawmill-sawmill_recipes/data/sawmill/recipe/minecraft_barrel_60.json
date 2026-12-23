@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:olive_log"
+      "item": "biomesoplenty:jacaranda_log"
     },
     {
-      "item": "natures_spirit:olive_wood"
+      "item": "biomesoplenty:jacaranda_wood"
     },
     {
-      "item": "natures_spirit:stripped_olive_log"
+      "item": "biomesoplenty:stripped_jacaranda_log"
     },
     {
-      "item": "natures_spirit:stripped_olive_wood"
+      "item": "biomesoplenty:stripped_jacaranda_wood"
     }
   ],
   "result": {

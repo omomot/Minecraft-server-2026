@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:bamboo_block"
+      "item": "betterend:end_lotus_log"
     },
     {
-      "item": "minecraft:stripped_bamboo_block"
+      "item": "betterend:end_lotus_bark"
+    },
+    {
+      "item": "betterend:end_lotus_stripped_log"
+    },
+    {
+      "item": "betterend:end_lotus_stripped_bark"
     }
   ],
   "result": {

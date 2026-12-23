@@ -2,21 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:dragon_tree_log"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "betterend:dragon_tree_bark"
-    },
-    {
-      "item": "betterend:dragon_tree_stripped_log"
-    },
-    {
-      "item": "betterend:dragon_tree_stripped_bark"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {
     "id": "toms_storage:inventory_configurator",
     "count": 1
   },
+  "ingredient_count": 3,
   "type": "sawmill:woodcutting"
 }

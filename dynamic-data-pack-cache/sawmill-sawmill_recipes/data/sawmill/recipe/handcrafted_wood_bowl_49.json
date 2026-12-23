@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "minecraft:crimson_planks"
+    "item": "biomesoplenty:redwood_planks"
   },
   "result": {
     "id": "handcrafted:wood_bowl",

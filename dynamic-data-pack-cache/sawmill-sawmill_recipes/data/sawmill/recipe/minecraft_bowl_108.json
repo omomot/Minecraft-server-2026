@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betternether:willow_log"
+      "item": "mynethersdelight:powdery_block"
     },
     {
-      "item": "betternether:willow_bark"
-    },
-    {
-      "item": "betternether:willow_stripped_log"
-    },
-    {
-      "item": "betternether:willow_stripped_bark"
+      "item": "mynethersdelight:stripped_powdery_block"
     }
   ],
   "result": {

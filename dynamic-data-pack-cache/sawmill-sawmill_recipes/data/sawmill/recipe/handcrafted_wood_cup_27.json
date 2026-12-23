@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "biomesoplenty:umbran_planks"
+    "item": "natures_spirit:cypress_planks"
   },
   "result": {
     "id": "handcrafted:wood_cup",

@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "natures_spirit:willow_planks"
+    "item": "betterend:dragon_tree_planks"
   },
   "result": {
     "id": "minecraft:bowl",

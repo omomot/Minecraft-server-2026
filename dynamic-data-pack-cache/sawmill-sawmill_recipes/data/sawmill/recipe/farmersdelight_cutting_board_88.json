@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:lacugrove_log"
+      "item": "betterend:mossy_glowshroom_log"
     },
     {
-      "item": "betterend:lacugrove_bark"
+      "item": "betterend:mossy_glowshroom_bark"
     },
     {
-      "item": "betterend:lacugrove_stripped_log"
+      "item": "betterend:mossy_glowshroom_stripped_log"
     },
     {
-      "item": "betterend:lacugrove_stripped_bark"
+      "item": "betterend:mossy_glowshroom_stripped_bark"
     }
   ],
   "result": {

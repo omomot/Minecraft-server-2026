@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:end_lotus_log"
+      "item": "betternether:willow_log"
     },
     {
-      "item": "betterend:end_lotus_bark"
+      "item": "betternether:willow_bark"
     },
     {
-      "item": "betterend:end_lotus_stripped_log"
+      "item": "betternether:willow_stripped_log"
     },
     {
-      "item": "betterend:end_lotus_stripped_bark"
+      "item": "betternether:willow_stripped_bark"
     }
   ],
   "result": {

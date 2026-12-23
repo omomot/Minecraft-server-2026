@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:azalea_log"
+      "item": "betterend:end_lotus_log"
     },
     {
-      "item": "charm:azalea_wood"
+      "item": "betterend:end_lotus_bark"
     },
     {
-      "item": "charm:stripped_azalea_log"
+      "item": "betterend:end_lotus_stripped_log"
     },
     {
-      "item": "charm:stripped_azalea_wood"
+      "item": "betterend:end_lotus_stripped_bark"
     }
   ],
   "result": {

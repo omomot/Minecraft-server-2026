@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:pale_oak_log"
+      "item": "natures_spirit:wisteria_log"
     },
     {
-      "item": "minecraft:pale_oak_wood"
+      "item": "natures_spirit:wisteria_wood"
     },
     {
-      "item": "minecraft:stripped_pale_oak_log"
+      "item": "natures_spirit:stripped_wisteria_log"
     },
     {
-      "item": "minecraft:stripped_pale_oak_wood"
+      "item": "natures_spirit:stripped_wisteria_wood"
     }
   ],
   "result": {

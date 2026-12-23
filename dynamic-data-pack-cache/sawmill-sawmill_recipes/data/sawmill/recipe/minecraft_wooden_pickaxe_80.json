@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "charm:ebony_log"
+      "item": "natures_spirit:ghaf_log"
     },
     {
-      "item": "charm:ebony_wood"
+      "item": "natures_spirit:ghaf_wood"
     },
     {
-      "item": "charm:stripped_ebony_log"
+      "item": "natures_spirit:stripped_ghaf_log"
     },
     {
-      "item": "charm:stripped_ebony_wood"
+      "item": "natures_spirit:stripped_ghaf_wood"
     }
   ],
   "result": {

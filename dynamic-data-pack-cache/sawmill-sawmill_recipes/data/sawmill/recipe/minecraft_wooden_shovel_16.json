@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "deeperdarker:blooming_stem"
+      "item": "betterend:jellyshroom_log"
     },
     {
-      "item": "deeperdarker:stripped_blooming_stem"
+      "item": "betterend:jellyshroom_bark"
+    },
+    {
+      "item": "betterend:jellyshroom_stripped_log"
+    },
+    {
+      "item": "betterend:jellyshroom_stripped_bark"
     }
   ],
   "result": {

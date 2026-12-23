@@ -1,7 +1,7 @@
 {
   "group": "planks",
   "ingredient": {
-    "item": "betterend:tenanea_planks"
+    "item": "minecraft:pale_oak_planks"
   },
   "result": {
     "id": "minecraft:bowl",

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:pythadendron_log"
+      "item": "minecraft:crimson_stem"
     },
     {
-      "item": "betterend:pythadendron_bark"
+      "item": "minecraft:crimson_hyphae"
     },
     {
-      "item": "betterend:pythadendron_stripped_log"
+      "item": "minecraft:stripped_crimson_stem"
     },
     {
-      "item": "betterend:pythadendron_stripped_bark"
+      "item": "minecraft:stripped_crimson_hyphae"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:mossy_glowshroom_log"
+      "item": "natures_spirit:aspen_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_bark"
+      "item": "natures_spirit:aspen_wood"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_log"
+      "item": "natures_spirit:stripped_aspen_log"
     },
     {
-      "item": "betterend:mossy_glowshroom_stripped_bark"
+      "item": "natures_spirit:stripped_aspen_wood"
     }
   ],
   "result": {

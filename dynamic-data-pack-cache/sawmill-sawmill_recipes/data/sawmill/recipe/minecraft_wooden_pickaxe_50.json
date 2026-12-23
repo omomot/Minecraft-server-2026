@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:palm_log"
+      "item": "betternether:anchor_tree_log"
     },
     {
-      "item": "biomesoplenty:palm_wood"
+      "item": "betternether:anchor_tree_bark"
     },
     {
-      "item": "biomesoplenty:stripped_palm_log"
+      "item": "betternether:anchor_tree_stripped_log"
     },
     {
-      "item": "biomesoplenty:stripped_palm_wood"
+      "item": "betternether:anchor_tree_stripped_bark"
     }
   ],
   "result": {

@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "betterend:pythadendron_log"
+      "item": "natures_spirit:willow_log"
     },
     {
-      "item": "betterend:pythadendron_bark"
+      "item": "natures_spirit:willow_wood"
     },
     {
-      "item": "betterend:pythadendron_stripped_log"
+      "item": "natures_spirit:stripped_willow_log"
     },
     {
-      "item": "betterend:pythadendron_stripped_bark"
+      "item": "natures_spirit:stripped_willow_wood"
     }
   ],
   "result": {

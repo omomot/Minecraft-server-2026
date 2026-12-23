@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "biomesoplenty:umbran_log"
+      "item": "natures_spirit:aspen_log"
     },
     {
-      "item": "biomesoplenty:umbran_wood"
+      "item": "natures_spirit:aspen_wood"
     },
     {
-      "item": "biomesoplenty:stripped_umbran_log"
+      "item": "natures_spirit:stripped_aspen_log"
     },
     {
-      "item": "biomesoplenty:stripped_umbran_wood"
+      "item": "natures_spirit:stripped_aspen_wood"
     }
   ],
   "result": {
